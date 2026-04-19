@@ -40,7 +40,9 @@ To prevent unauthorized access to the 4K/Binaural files:
 - **B2B Licensing:** Charge $49/month for commercial use (waiting rooms, spas).
 - **Creator Subscriptions:** Allow fans to subscribe to a specific "Founding Creator" for $4.99/month for unlimited access to *their* local content only.
 
-## 5. Next Prototype Updates
-- [ ] Add "Unlock with 1 Credit" button to `player.html`.
-- [ ] Create a "Buy Credits" modal in the user dashboard.
-- [ ] Update `creators.html` with the 70/30 split guarantee.
+## 5. Current Implementation Status
+- **Backend/DB:** Supabase (PostgreSQL) - **Initialized at thwmuuqsbjbdiwalgthi.supabase.co**
+- **Wallet System:** Mindful Coins (Procedures `handle_top_up`, `process_unlock`, `process_refund` deployed).
+- **Frontend Prototype:** Interactive player with lock/unlock flow.
+
+## 6. Next Steps

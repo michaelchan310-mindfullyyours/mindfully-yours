@@ -2,7 +2,7 @@
 -- To be executed in the Supabase SQL Editor
 
 -- 1. Handle Top Up
-CREATE OR REPLACE FUNCTION handle_top_up(target_user_id UUID, topup_amount INTEGER, desc TEXT)
+CREATE OR REPLACE FUNCTION handle_top_up(target_user_id UUID, topup_amount INTEGER, p_description TEXT)
 RETURNS void AS $$
 BEGIN
   -- Update Balance
@@ -12,7 +12,7 @@ BEGIN
 
   -- Log Transaction
   INSERT INTO transactions (user_id, amount, type, description)
-  VALUES (target_user_id, topup_amount, 'topup', desc);
+  VALUES (target_user_id, topup_amount, 'topup', p_description);
 END;
 $$ LANGUAGE plpgsql SECURITY DEFINER;
 
