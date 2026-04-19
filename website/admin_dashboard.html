@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Mindful Coins Management</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Montserrat', sans-serif; background: #fdfcfb; }
+        .glass-box { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); border: 1px solid #e7e5e4; }
+    </style>
+</head>
+<body class="p-10">
+
+    <div class="max-w-6xl mx-auto">
+        <header class="mb-12">
+            <h1 class="text-3xl font-bold text-stone-900">Mindful Coins Management</h1>
+            <p class="text-stone-500 mt-2">Monitor global consumption, manage wallets, and handle refunds.</p>
+        </header>
+
+        <!-- Stats Overview -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-12">
+            <div class="glass-box p-6 rounded-3xl">
+                <p class="text-[10px] uppercase tracking-widest text-stone-400 mb-2">Total Coins in Circulation</p>
+                <p class="text-2xl font-bold">1,245,670</p>
+            </div>
+            <div class="glass-box p-6 rounded-3xl">
+                <p class="text-[10px] uppercase tracking-widest text-stone-400 mb-2">Total Revenue (30% Share)</p>
+                <p class="text-2xl font-bold text-green-600">$12,456.70</p>
+            </div>
+            <div class="glass-box p-6 rounded-3xl">
+                <p class="text-[10px] uppercase tracking-widest text-stone-400 mb-2">Active Creators Paid</p>
+                <p class="text-2xl font-bold">142</p>
+            </div>
+            <div class="glass-box p-6 rounded-3xl border-orange-200 bg-orange-50/50">
+                <p class="text-[10px] uppercase tracking-widest text-orange-400 mb-2">Pending Refunds</p>
+                <p class="text-2xl font-bold text-orange-600">3</p>
+            </div>
+        </div>
+
+        <!-- Recent Transactions -->
+        <div class="glass-box rounded-3xl overflow-hidden mb-12">
+            <div class="px-8 py-6 border-b border-stone-100 flex justify-between items-center">
+                <h2 class="font-bold uppercase tracking-widest text-xs">Recent Transactions</h2>
+                <button class="text-[10px] text-stone-400 hover:text-stone-900 underline">Export CSV</button>
+            </div>
+            <table class="w-full text-left">
+                <thead class="bg-stone-50 text-[10px] uppercase tracking-widest text-stone-400">
+                    <tr>
+                        <th class="px-8 py-4">Transaction ID</th>
+                        <th class="px-8 py-4">User</th>
+                        <th class="px-8 py-4">Type</th>
+                        <th class="px-8 py-4">Amount</th>
+                        <th class="px-8 py-4">Status</th>
+                        <th class="px-8 py-4 text-right">Action</th>
+                    </tr>
+                </thead>
+                <tbody class="text-sm divide-y divide-stone-50" id="txTable">
+                    <!-- Example 1: Spend -->
+                    <tr>
+                        <td class="px-8 py-5 font-mono text-xs">TX-78452-96</td>
+                        <td class="px-8 py-5">Sarah Jenkins</td>
+                        <td class="px-8 py-5 text-stone-500">Spend (Skógafoss Mist)</td>
+                        <td class="px-8 py-5 font-bold">-1 Coin</td>
+                        <td class="px-8 py-5"><span class="px-2 py-1 bg-green-50 text-green-600 rounded-full text-[10px] font-bold">COMPLETED</span></td>
+                        <td class="px-8 py-5 text-right"><button onclick="refund('TX-78452-96')" class="text-orange-500 hover:text-orange-700 underline text-xs">Issue Refund</button></td>
+                    </tr>
+                    <!-- Example 2: Topup -->
+                    <tr>
+                        <td class="px-8 py-5 font-mono text-xs">TX-99651-12</td>
+                        <td class="px-8 py-5">Li Wei</td>
+                        <td class="px-8 py-5 text-stone-500">Top-up (Harmony Pack)</td>
+                        <td class="px-8 py-5 font-bold text-green-600">+25 Coins</td>
+                        <td class="px-8 py-5"><span class="px-2 py-1 bg-green-50 text-green-600 rounded-full text-[10px] font-bold">COMPLETED</span></td>
+                        <td class="px-8 py-5 text-right"><button class="text-stone-300 cursor-not-allowed text-xs">N/A</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Refund Modal (Simplified) -->
+        <div id="refundOverlay" class="fixed inset-0 bg-stone-900/50 backdrop-blur-sm z-50 hidden flex items-center justify-center">
+            <div class="bg-white p-10 rounded-[3rem] max-w-md w-full text-center">
+                <h3 class="text-2xl font-bold mb-4">Process Refund?</h3>
+                <p class="text-stone-500 text-sm mb-8 leading-relaxed">This will return 1 Mindful Coin to Sarah Jenkins and remove her permanent access to the Skógafoss content.</p>
+                <div class="flex space-x-4">
+                    <button onclick="closeRefund()" class="flex-1 py-4 bg-stone-100 rounded-full text-sm font-bold">Cancel</button>
+                    <button onclick="confirmRefund()" class="flex-1 py-4 bg-orange-500 text-white rounded-full text-sm font-bold">Yes, Refund</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        function refund(id) {
+            document.getElementById('refundOverlay').classList.remove('hidden');
+        }
+        function closeRefund() {
+            document.getElementById('refundOverlay').classList.add('hidden');
+        }
+        function confirmRefund() {
+            alert('Refund Processed. 1 Mindful Coin has been returned to the user wallet.');
+            closeRefund();
+        }
+    </script>
+</body>
+</html>

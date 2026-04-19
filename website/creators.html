@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creator Portal | Mindfully Yours</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <style>
+        body { font-family: 'Montserrat', sans-serif; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .glass-nav { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); }
+        .input-serene {
+            background: #fdfcfb; border: 1px solid #e7e5e4; border-radius: 1rem;
+            padding: 1rem 1.5rem; transition: all 0.3s;
+        }
+        .input-serene:focus { outline: none; border-color: #444; box-shadow: 0 0 15px rgba(0,0,0,0.05); }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav border-b border-stone-200">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold tracking-tighter text-stone-800 uppercase">MINDFULLY <span class="font-light italic text-stone-500">YOURS</span></a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest text-stone-600">
+                <a href="about.html" class="hover:text-stone-900 transition">About</a>
+                <a href="explore.html" class="hover:text-stone-900 transition">Explore</a>
+                <a href="creators.html" class="text-stone-900 font-bold border-b-2 border-stone-900 transition">Creators</a>
+                <a href="contact.html" class="hover:text-stone-900 transition">Contact</a>
+                <a href="index.html" class="px-6 py-2 bg-stone-900 text-white rounded-full hover:bg-stone-700 transition">Home</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="pt-40 pb-20 px-6 bg-stone-900 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto relative z-10" data-aos="fade-up">
+            <h1 class="text-5xl md:text-7xl mb-6">Become an Ambient Creator</h1>
+            <p class="text-xl md:text-2xl text-stone-400 font-light max-w-3xl">Turn the serenity of your home into a gift for the world. We are seeking the first wave of creators for our Founding Five pilot phase.</p>
+        </div>
+        <!-- Decorative Circle -->
+        <div class="absolute top-0 right-0 w-full h-full opacity-10 flex items-center justify-center">
+            <div class="w-[800px] h-[800px] border border-white rounded-full"></div>
+            <div class="absolute w-[600px] h-[600px] border border-white rounded-full"></div>
+        </div>
+    </header>
+
+    <main class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-24">
+            
+            <!-- Left: Why Join? -->
+            <div data-aos="fade-right">
+                <span class="text-stone-400 text-xs uppercase tracking-[0.3em] mb-4 block">The Opportunity</span>
+                <h2 class="text-4xl mb-12">Your environment has the power to heal.</h2>
+                
+                <div class="space-y-12">
+                    <div class="flex space-x-6">
+                        <div class="flex-shrink-0 w-12 h-12 bg-stone-200 rounded-full flex items-center justify-center font-bold">1</div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Global Impact</h3>
+                            <p class="text-stone-600 font-light">Bring peace to urban centers, hospitals, and busy professionals around the world.</p>
+                        </div>
+                    </div>
+                    <div class="flex space-x-6">
+                        <div class="flex-shrink-0 w-12 h-12 bg-stone-200 rounded-full flex items-center justify-center font-bold text-stone-900">2</div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Fair Monetization (70/30 Share)</h3>
+                            <p class="text-stone-600 font-light">Every $0.99 (1 Mindful Coin) sale triggers an immediate $0.69 transfer to your account. We handle the transaction fees and global tax compliance.</p>
+                        </div>
+                    </div>
+                    <div class="flex space-x-6">
+                        <div class="flex-shrink-0 w-12 h-12 bg-stone-200 rounded-full flex items-center justify-center font-bold">3</div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Technical Support</h3>
+                            <p class="text-stone-600 font-light">Join our community of field recordists and learn the latest in binaural audio and HDR visual techniques.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-20 p-10 bg-white border border-stone-200 rounded-[3rem] shadow-sm">
+                    <h3 class="text-2xl font-bold mb-6 italic italic text-stone-800">"The silence of the Namib desert was my secret for years. Mindfully Yours allowed me to share that peace with a doctor in Tokyo."</h3>
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 bg-stone-300 rounded-full"></div>
+                        <div>
+                            <p class="font-bold">Kofi Abara</p>
+                            <p class="text-xs text-stone-400 uppercase tracking-widest">Founding Creator, Namibia</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-12 space-y-8" data-aos="fade-up">
+                    <h2 class="text-3xl mb-8">Content Quality Standards</h2>
+                    <ul class="space-y-6">
+                        <li class="flex items-start space-x-4">
+                            <div class="text-green-500 mt-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold uppercase text-[10px] tracking-widest mb-1">Visual minimalism</h4>
+                                <p class="text-sm text-stone-500 font-light">Static, high-resolution (4K+) "Living Photos" with zero or minimal camera movement.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start space-x-4">
+                            <div class="text-green-500 mt-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold uppercase text-[10px] tracking-widest mb-1">Authentic Audio</h4>
+                                <p class="text-sm text-stone-500 font-light">Raw field recordings with zero music, voiceover, or artificial enhancements.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start space-x-4">
+                            <div class="text-green-500 mt-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold uppercase text-[10px] tracking-widest mb-1">Zero Intrusion</h4>
+                                <p class="text-sm text-stone-500 font-light">Content must be free from man-made noises (cars, planes) and commercial branding.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Right: Application Form -->
+            <div id="apply" class="bg-white p-12 md:p-16 rounded-[4rem] shadow-2xl border border-stone-100" data-aos="fade-left">
+                <h2 class="text-3xl font-bold mb-8">Apply for the Pilot Phase</h2>
+                <form id="creatorForm" class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="flex flex-col space-y-2">
+                            <label class="text-[10px] uppercase tracking-widest text-stone-400 ml-4">Full Name</label>
+                            <input type="text" placeholder="Your Name" class="input-serene" required>
+                        </div>
+                        <div class="flex flex-col space-y-2">
+                            <label class="text-[10px] uppercase tracking-widest text-stone-400 ml-4">Email Address</label>
+                            <input type="email" placeholder="email@example.com" class="input-serene" required>
+                        </div>
+                    </div>
+                    <div class="flex flex-col space-y-2">
+                        <label class="text-[10px] uppercase tracking-widest text-stone-400 ml-4">Your Primary Location</label>
+                        <select class="input-serene appearance-none" required>
+                            <option value="">Select a Pilot Country</option>
+                            <option value="iceland">Iceland</option>
+                            <option value="namibia">Namibia</option>
+                            <option value="peru">Peru</option>
+                            <option value="china">China</option>
+                            <option value="oman">Oman</option>
+                            <option value="other">Other / Expansion Candidate</option>
+                        </select>
+                    </div>
+                    <div class="flex flex-col space-y-2">
+                        <label class="text-[10px] uppercase tracking-widest text-stone-400 ml-4">Portfolio Link (YouTube, Vimeo, etc.)</label>
+                        <input type="url" placeholder="https://..." class="input-serene">
+                    </div>
+                    <div class="flex flex-col space-y-2">
+                        <label class="text-[10px] uppercase tracking-widest text-stone-400 ml-4">Tell us about the serenity of your place</label>
+                        <textarea placeholder="Describe the sights and sounds you want to capture..." class="input-serene h-32"></textarea>
+                    </div>
+                    <div class="pt-6">
+                        <button type="submit" class="w-full py-5 bg-stone-900 text-white rounded-[1.5rem] font-bold text-lg hover:bg-stone-700 transition shadow-xl">Submit Application</button>
+                    </div>
+                </form>
+
+                <!-- Success State -->
+                <div id="successMsg" class="hidden text-center py-20">
+                    <div class="w-20 h-20 bg-green-50 text-green-500 rounded-full flex items-center justify-center mx-auto mb-8">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                        </svg>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-4">Application Received</h3>
+                    <p class="text-stone-500">Thank you for sharing your vision. Our team will review your portfolio and reach out within 7 days.</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-24 px-6 bg-stone-50 border-t border-stone-200">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-16 mb-20">
+                <div class="col-span-2">
+                    <div class="text-2xl font-bold mb-6">GLOBAL <span class="font-light italic text-stone-500">SERENITY</span></div>
+                    <p class="text-stone-500 font-light max-w-sm leading-relaxed">Experience the world's most peaceful landscapes through the eyes and ears of those who call them home.</p>
+                </div>
+                <div>
+                    <h4 class="text-xs uppercase tracking-widest font-bold mb-6">Platform</h4>
+                    <ul class="space-y-4 text-stone-500 text-sm font-light">
+                        <li><a href="about.html" class="hover:text-stone-900 transition">Our Mission</a></li>
+                        <li><a href="explore.html" class="hover:text-stone-900 transition">Explore Maps</a></li>
+                        <li><a href="creators.html" class="hover:text-stone-900 transition">Become a Creator</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xs uppercase tracking-widest font-bold mb-6">Newsletter</h4>
+                    <p class="text-xs text-stone-400 mb-4 tracking-widest">STAY SERENE</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your email" class="bg-white border border-stone-200 px-4 py-2 rounded-l-lg text-sm w-full focus:outline-none focus:border-stone-400 transition">
+                        <button class="bg-stone-900 text-white px-4 py-2 rounded-r-lg text-sm hover:bg-stone-700 transition">Join</button>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-10 border-t border-stone-200 flex flex-col md:flex-row justify-between items-center text-stone-400 text-[10px] uppercase tracking-[0.3em]">
+                <div class="flex space-x-12 mb-6 md:mb-0">
+                    <a href="#" class="hover:text-stone-900 transition">Privacy</a>
+                    <a href="#" class="hover:text-stone-900 transition">Terms</a>
+                    <a href="#" class="hover:text-stone-900 transition">Contact</a>
+                </div>
+                <p>&copy; 2026 MINDFULLY YOURS. ALL RIGHTS RESERVED.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init();
+
+        document.getElementById('creatorForm').onsubmit = function(e) {
+            e.preventDefault();
+            this.classList.add('hidden');
+            document.getElementById('successMsg').classList.remove('hidden');
+            window.scrollTo({ top: document.getElementById('apply').offsetTop - 100, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
+);
+
+        document.getElementById('creatorForm').onsubmit = function(e) {
+            e.preventDefault();
+            this.classList.add('hidden');
+            document.getElementById('successMsg').classList.remove('hidden');
+            window.scrollTo({ top: document.getElementById('apply').offsetTop - 100, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>

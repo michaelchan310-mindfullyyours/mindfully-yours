@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Serenity | Mindfully Yours</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <style>
+        body { font-family: 'Montserrat', sans-serif; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .glass-nav { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); }
+        .hover-card:hover img { transform: scale(1.05); }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav border-b border-stone-200">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold tracking-tighter text-stone-800 uppercase">MINDFULLY <span class="font-light italic text-stone-500">YOURS</span></a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest text-stone-600">
+                <a href="about.html" class="hover:text-stone-900 transition">About</a>
+                <a href="explore.html" class="text-stone-900 font-bold border-b-2 border-stone-900 transition">Explore</a>
+                <a href="creators.html" class="hover:text-stone-900 transition">Creators</a>
+                <a href="contact.html" class="hover:text-stone-900 transition">Contact</a>
+                <div class="flex items-center space-x-4 border-l border-stone-200 pl-8">
+                    <div class="flex flex-col items-end">
+                        <span class="text-[10px] font-bold text-stone-900 tracking-widest uppercase">12 MINDFUL COINS</span>
+                        <a href="#" class="text-[9px] text-stone-400 hover:text-stone-600 underline uppercase tracking-tighter">Buy More</a>
+                    </div>
+                    <a href="index.html" class="px-6 py-2 bg-stone-900 text-white rounded-full hover:bg-stone-700 transition">Home</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="pt-32 pb-16 px-6 bg-white border-b border-stone-100">
+        <div class="max-w-7xl mx-auto">
+            <h1 class="text-5xl md:text-6xl mb-4" data-aos="fade-right">Explore the World</h1>
+            <p class="text-xl text-stone-500 font-light max-w-2xl" data-aos="fade-right" data-aos-delay="100">Browse immersive content from our founding creators. Filter by mood or region to find your perfect state of serenity.</p>
+            
+            <!-- Filters -->
+            <div class="mt-12 flex flex-wrap gap-4" data-aos="fade-up" data-aos-delay="200">
+                <button class="px-6 py-2 bg-stone-900 text-white rounded-full text-xs uppercase tracking-widest">All Regions</button>
+                <button class="px-6 py-2 bg-white border border-stone-200 text-stone-600 rounded-full text-xs uppercase tracking-widest hover:border-stone-400 transition">Iceland</button>
+                <button class="px-6 py-2 bg-white border border-stone-200 text-stone-600 rounded-full text-xs uppercase tracking-widest hover:border-stone-400 transition">Namibia</button>
+                <button class="px-6 py-2 bg-white border border-stone-200 text-stone-600 rounded-full text-xs uppercase tracking-widest hover:border-stone-400 transition">Peru</button>
+                <button class="px-6 py-2 bg-white border border-stone-200 text-stone-600 rounded-full text-xs uppercase tracking-widest hover:border-stone-400 transition">China</button>
+                <button class="px-6 py-2 bg-white border border-stone-200 text-stone-600 rounded-full text-xs uppercase tracking-widest hover:border-stone-400 transition">Oman</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Grid Content -->
+    <main class="py-16 px-6 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+            
+            <!-- Iceland Card -->
+            <div class="hover-card group cursor-pointer" data-aos="fade-up" onclick="location.href='player.html?region=iceland'">
+                <div class="relative overflow-hidden rounded-3xl aspect-video mb-6 shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1504109586057-7a2ae83d1338?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Iceland Waterfall" class="w-full h-full object-cover transition-transform duration-700">
+                    <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-all"></div>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <span class="text-[10px] uppercase tracking-[0.2em] bg-white/20 px-3 py-1 rounded-full backdrop-blur-sm">Soundscape + HDR</span>
+                    </div>
+                </div>
+                <h3 class="text-2xl font-bold mb-2">Skógafoss Mist</h3>
+                <p class="text-stone-500 font-light italic mb-4">"The eternal roar of the primal North."</p>
+                <div class="flex items-center space-x-2 text-xs uppercase tracking-widest text-stone-400">
+                    <span>Iceland</span>
+                    <span>•</span>
+                    <span>Water</span>
+                </div>
+            </div>
+
+            <!-- Namibia Card -->
+            <div class="hover-card group cursor-pointer" data-aos="fade-up" data-aos-delay="100" onclick="location.href='player.html?region=namibia'">
+                <div class="relative overflow-hidden rounded-3xl aspect-video mb-6 shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Namib Desert" class="w-full h-full object-cover transition-transform duration-700">
+                    <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-all"></div>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <span class="text-[10px] uppercase tracking-[0.2em] bg-white/20 px-3 py-1 rounded-full backdrop-blur-sm">Binaural Audio</span>
+                    </div>
+                </div>
+                <h3 class="text-2xl font-bold mb-2">Sossusvlei Sands</h3>
+                <p class="text-stone-500 font-light italic mb-4">"Where the desert wind whispers to the sky."</p>
+                <div class="flex items-center space-x-2 text-xs uppercase tracking-widest text-stone-400">
+                    <span>Namibia</span>
+                    <span>•</span>
+                    <span>Wind</span>
+                </div>
+            </div>
+
+            <!-- Peru Card -->
+            <div class="hover-card group cursor-pointer" data-aos="fade-up" data-aos-delay="200" onclick="location.href='player.html?region=peru'">
+                <div class="relative overflow-hidden rounded-3xl aspect-video mb-6 shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1526392060635-9d6019884377?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Andean Peak" class="w-full h-full object-cover transition-transform duration-700">
+                    <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-all"></div>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <span class="text-[10px] uppercase tracking-[0.2em] bg-white/20 px-3 py-1 rounded-full backdrop-blur-sm">4K Living Photo</span>
+                    </div>
+                </div>
+                <h3 class="text-2xl font-bold mb-2">Sacred Valley Stream</h3>
+                <p class="text-stone-500 font-light italic mb-4">"The rhythmic pulse of the high Andes."</p>
+                <div class="flex items-center space-x-2 text-xs uppercase tracking-widest text-stone-400">
+                    <span>Peru</span>
+                    <span>•</span>
+                    <span>Water</span>
+                </div>
+            </div>
+
+             <!-- China Card -->
+             <div class="hover-card group cursor-pointer" data-aos="fade-up" onclick="location.href='player.html?region=china'">
+                <div class="relative overflow-hidden rounded-3xl aspect-video mb-6 shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1523733566447-739343940176?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Yunnan Tea Hill" class="w-full h-full object-cover transition-transform duration-700">
+                    <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-all"></div>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <span class="text-[10px] uppercase tracking-[0.2em] bg-white/20 px-3 py-1 rounded-full backdrop-blur-sm">Ambient Culture</span>
+                    </div>
+                </div>
+                <h3 class="text-2xl font-bold mb-2">Shangri-La Chimes</h3>
+                <p class="text-stone-500 font-light italic mb-4">"The soft echo of ancient serenity."</p>
+                <div class="flex items-center space-x-2 text-xs uppercase tracking-widest text-stone-400">
+                    <span>China</span>
+                    <span>•</span>
+                    <span>Culture</span>
+                </div>
+            </div>
+
+            <!-- Oman Card -->
+            <div class="hover-card group cursor-pointer" data-aos="fade-up" data-aos-delay="100" onclick="location.href='player.html?region=oman'">
+                <div class="relative overflow-hidden rounded-3xl aspect-video mb-6 shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1549410183-999321308a7f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Oman Canyon" class="w-full h-full object-cover transition-transform duration-700">
+                    <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-all"></div>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <span class="text-[10px] uppercase tracking-[0.2em] bg-white/20 px-3 py-1 rounded-full backdrop-blur-sm">Deep Silence</span>
+                    </div>
+                </div>
+                <h3 class="text-2xl font-bold mb-2">Jabal Akhdar Silence</h3>
+                <p class="text-stone-500 font-light italic mb-4">"The profound stillness of the stone giants."</p>
+                <div class="flex items-center space-x-2 text-xs uppercase tracking-widest text-stone-400">
+                    <span>Oman</span>
+                    <span>•</span>
+                    <span>Silence</span>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-24 px-6 bg-stone-50 border-t border-stone-200">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-16 mb-20">
+                <div class="col-span-2">
+                    <div class="text-2xl font-bold mb-6">GLOBAL <span class="font-light italic text-stone-500">SERENITY</span></div>
+                    <p class="text-stone-500 font-light max-w-sm leading-relaxed">Experience the world's most peaceful landscapes through the eyes and ears of those who call them home.</p>
+                </div>
+                <div>
+                    <h4 class="text-xs uppercase tracking-widest font-bold mb-6">Platform</h4>
+                    <ul class="space-y-4 text-stone-500 text-sm font-light">
+                        <li><a href="about.html" class="hover:text-stone-900 transition">Our Mission</a></li>
+                        <li><a href="explore.html" class="hover:text-stone-900 transition">Explore Maps</a></li>
+                        <li><a href="creators.html" class="hover:text-stone-900 transition">Become a Creator</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xs uppercase tracking-widest font-bold mb-6">Newsletter</h4>
+                    <p class="text-xs text-stone-400 mb-4 tracking-widest">STAY SERENE</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your email" class="bg-white border border-stone-200 px-4 py-2 rounded-l-lg text-sm w-full focus:outline-none focus:border-stone-400 transition">
+                        <button class="bg-stone-900 text-white px-4 py-2 rounded-r-lg text-sm hover:bg-stone-700 transition">Join</button>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-10 border-t border-stone-200 flex flex-col md:flex-row justify-between items-center text-stone-400 text-[10px] uppercase tracking-[0.3em]">
+                <div class="flex space-x-12 mb-6 md:mb-0">
+                    <a href="#" class="hover:text-stone-900 transition">Privacy</a>
+                    <a href="#" class="hover:text-stone-900 transition">Terms</a>
+                    <a href="#" class="hover:text-stone-900 transition">Contact</a>
+                </div>
+                <p>&copy; 2026 MINDFULLY YOURS. ALL RIGHTS RESERVED.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>
+                <a href="#" class="hover:text-stone-900 transition">Contact</a>
+                </div>
+                <p>&copy; 2026 MINDFULLY YOURS. ALL RIGHTS RESERVED.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>
