@@ -26,7 +26,7 @@ export default function Layout({ children }) {
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-16 mb-20">
             <div className="col-span-2">
-              <div className="text-2xl font-bold mb-6">GLOBAL <span className="font-light italic text-stone-500">SERENITY</span></div>
+              <div className="text-2xl font-bold mb-6">MINDFULLY <span className="font-light italic text-stone-500">YOURS</span></div>
               <p className="text-stone-500 font-light max-w-sm leading-relaxed">
                 Experience the world's most peaceful landscapes through the eyes and ears of those who call them home.
               </p>
@@ -55,6 +55,13 @@ export default function Layout({ children }) {
               <Link href="/contact" className="hover:text-stone-900 transition">Contact</Link>
             </div>
             <p>&copy; 2026 MINDFULLY YOURS. ALL RIGHTS RESERVED.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  )
+}
+ULLY YOURS. ALL RIGHTS RESERVED.</p>
           </div>
         </div>
       </footer>

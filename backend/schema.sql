@@ -1,4 +1,4 @@
--- Database Schema for Mindful Yours (Mindful Coins System)
+-- Database Schema for Mindfully Yours (Mindful Coins System)
 -- To be executed in the Supabase SQL Editor
 
 -- 1. Profiles Table (Extends Auth.Users)

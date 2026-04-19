@@ -1,5 +1,5 @@
 /**
- * Mindful Yours: Wallet Service (Node.js/Supabase)
+ * Mindfully Yours: Wallet Service (Node.js/Supabase)
  * Handles Top-ups, Consumption, and Refunds
  */
 
