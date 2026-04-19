@@ -8,11 +8,12 @@ export default function Layout({ children }) {
           <Link href="/" className="text-2xl font-bold tracking-tighter text-stone-800 uppercase">
             MINDFULLY <span className="font-light italic text-stone-500">YOURS</span>
           </Link>
-          <div className="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest text-stone-600">
+          <div className="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest text-stone-600 items-center">
             <Link href="/about" className="hover:text-stone-900 transition">About</Link>
             <Link href="/explore" className="hover:text-stone-900 transition">Explore</Link>
             <Link href="/creators" className="hover:text-stone-900 transition">Creators</Link>
             <Link href="/contact" className="hover:text-stone-900 transition">Contact</Link>
+            <Link href="/login" className="hover:text-stone-900 transition">Login</Link>
             <Link href="/explore" className="px-6 py-2 bg-stone-900 text-white rounded-full hover:bg-stone-700 transition">
               Get Started
             </Link>
@@ -55,13 +56,6 @@ export default function Layout({ children }) {
               <Link href="/contact" className="hover:text-stone-900 transition">Contact</Link>
             </div>
             <p>&copy; 2026 MINDFULLY YOURS. ALL RIGHTS RESERVED.</p>
-          </div>
-        </div>
-      </footer>
-    </div>
-  )
-}
-ULLY YOURS. ALL RIGHTS RESERVED.</p>
           </div>
         </div>
       </footer>
